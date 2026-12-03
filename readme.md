@@ -1,9 +1,9 @@
 <div align="center">
 
 <!-- 🎬 MAIN BANNER -->
-<img src="./Gif Jamee Ascii.gif" width="100%" alt="banner">
+<!-- <img src="./Gif Jamee Ascii.gif" width="100%" alt="banner">
 
-<br><br>
+<br><br> -->
 
 # 👋 Hi, I'm JAMEE
 ### 🚀 Full-Stack Web Developer | ⚡ Competitive Programmer | 🎓 Student @ East Delta University

@@ -6,7 +6,7 @@
 <br><br> -->
 
 # 👋 Hi, I'm JAMEE
-### 🚀 Full-Stack Web Developer | ⚡ Competitive Programmer | 🎓 Student @ East Delta University
+###  Full-Stack Web Developer |  Competitive Programmer | 🎓 Student @ East Delta University
 
 <br>
 

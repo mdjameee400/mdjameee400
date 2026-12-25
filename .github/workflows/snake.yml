@@ -9,8 +9,7 @@ on:
       - main
       - master
 
-permissions:
-  contents: write
+permissions: {}
 
 jobs:
   generate:

@@ -1,23 +1,20 @@
-<div align="center">
-
-<!-- 🖼️ VECTOR HEADER BANNER -->
-<img src="./assets/header-banner.svg" width="100%" alt="Muhammad Abdullah Al Jame Banner" />
-
-<br><br>
-
-# Hi 👋 I'm Jamee
+### Hello world, I'm Jamee 👋
 
 <p align="center">
-  MERN Stack Developer &amp; Chief Technology Officer (CTO) with a strong passion for problem-solving, building scalable web applications, real-time systems, and AI/ML engineering.
+  <img src="./assets/hero-banner.svg" width="100%" alt="Jamee Tech Stack Circuit Banner" />
 </p>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=mdjameee400&style=flat-square&color=39d353&label=PROFILE+VIEWS" alt="Profile Views" />
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=mdjameee400&style=flat-square&color=e05d44&label=Profile+views" alt="Profile Views" />
+  &nbsp;
+  <a href="https://github.com/mdjameee400" target="_blank">
+    <img src="https://img.shields.io/github/followers/mdjameee400?label=Follow&style=social" alt="GitHub Follow" />
+  </a>
 </p>
 
 ### 🌟 Reach Me On
 
-<p align="center">
+<p align="left">
   <a href="mailto:mdjamee400@gmail.com">
     <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
@@ -35,21 +32,9 @@
   </a>
 </p>
 
-</div>
-
 ---
 
 <div align="center">
-
-## 📚 Languages &amp; Tools I Have Placed My Hands On
-
-<br>
-
-<img src="https://skillicons.dev/icons?i=c,cpp,py,js,ts,react,nextjs,tailwind,html,css,nodejs&perline=11" alt="Languages and Frontend" />
-<br>
-<img src="https://skillicons.dev/icons?i=express,mongodb,mysql,supabase,firebase,git,github,postman,vercel,vscode&perline=10" alt="Backend and Tools" />
-
-<br><br>
 
 ## 💻 Tech Stack
 

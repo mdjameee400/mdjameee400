@@ -1,4 +1,4 @@
-### Hello world, I'm Jamee 👋
+### Hi, I'm Jamee 👋
 
 <p align="center">
   <img src="./assets/hero-banner.svg" width="100%" alt="Jamee Tech Stack Circuit Banner" />

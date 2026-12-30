@@ -1,7 +1,7 @@
 ### Hi, I'm Jamee 👋
 
 <p align="center">
-  <img src="./assets/hero-banner.svg" width="100%" alt="Jamee Tech Stack Circuit Banner" />
+  <img src="./assets/Github.jpg" width="100%" alt="Jamee Tech Stack Circuit Banner" />
 </p>
 
 <p align="left">

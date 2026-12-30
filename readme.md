@@ -160,10 +160,11 @@
 
 <br><br>
 
-<!-- Japanese-themed vector footer retained for later:
+<!-- Japanese-themed vector footer -->
 <img src="./assets/footer-vector.svg" width="100%" alt="Scenic Vector Footer" />
--->
 
+<!-- Landscape cover retained for later:
 <img src="./assets/anime-landscape-cover.png" width="100%" alt="Anime-inspired coding in a quiet countryside landscape" />
+-->
 
 </div>

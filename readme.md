@@ -1,8 +1,8 @@
-### Hi, I'm Jamee 👋
-
 <p align="center">
-  <img src="./assets/Github.jpg" width="100%" alt="Jamee Tech Stack Circuit Banner" />
+  <img src="./assets/github_cover.jpeg" width="100%" alt="Jamee's GitHub cover" />
 </p>
+
+### Hi, I'm Jamee 👋
 
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=mdjameee400&style=flat-square&color=e05d44&label=Profile+views" alt="Profile Views" />
@@ -37,6 +37,10 @@
 <div align="center">
 
 ## 💻 Tech Stack
+
+<p align="center">
+  <img src="./assets/Github.jpg" width="100%" alt="Jamee's technology stack banner" />
+</p>
 
 **Languages:**
 <p align="center">
@@ -161,7 +165,7 @@
 <br><br>
 
 <!-- Japanese-themed vector footer -->
-<img src="./assets/footer-vector.svg" width="100%" alt="Scenic Vector Footer" />
+<!-- <img src="./assets/footer-vector.svg" width="100%" alt="Scenic Vector Footer" /> -->
 
 <!-- Landscape cover retained for later:
 <img src="./assets/anime-landscape-cover.png" width="100%" alt="Anime-inspired coding in a quiet countryside landscape" />
